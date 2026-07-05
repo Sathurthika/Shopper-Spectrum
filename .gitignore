@@ -1,0 +1,4 @@
+models/product_similarity.pkl
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
